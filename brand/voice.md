@@ -1,5 +1,13 @@
 # Voice
 
+> **Written for the editing product (2026-07).** Since the founders' decision of 2026-12
+> SudoCut is a media research lab and the hosted editor has closed. The register
+> below — honesty over polish, numbers as the argument, say it then stop — still
+> governs the lab site. The *example lines* are product copy: do not reuse them
+> on lab pages. New examples follow the founders' new mission / public line and
+> the lab charter replacing soul.md; until those exist, this
+> file is not rewritten.
+
 > **Say it, then stop.**
 
 The product removes footage. The writing removes words.
@@ -78,7 +86,7 @@ Notes on Korean register:
 > **Open question.** soul.md logs an unresolved brand-tone question: does the
 > `sudo rm` developer pun go on the front, or stay an inside easter egg? If the
 > main target is non-developer creators, the second is recommended. Not decided.
-> See `docs/open-questions.md`.
+> (`docs/open-questions.md`, cited here before, was never created.)
 
 ---
 

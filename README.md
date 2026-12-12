@@ -1,11 +1,24 @@
 # sudocut/home
 
-The SudoCut **company website**, and the design system behind it.
+The website of SudoCut, a media research lab that uses AI, and the design system
+behind it. Served at `company.sudo-cut.com`.
 
-> `sudo rm the boring parts.`
+Not the account app: sign-in, Account and Billing live in
+[`sudocut/web`](https://github.com/sudocut/web) at `www.sudo-cut.com`, and the
+public API at `api.sudo-cut.com`. Strategy and meeting logs live
+in [`sudocut/meta`](https://github.com/sudocut/meta).
 
-Not the product. The product app lives in [`sudocut/web`](https://github.com/sudocut/web);
-strategy and meeting logs live in [`sudocut/meta`](https://github.com/sudocut/meta).
+## Routes
+
+| Route | What it is |
+|---|---|
+| `/{en,ko}` | The lab: statement, the three research tracks, the API, latest work, YouTube integration band |
+| `/research` | The three tracks — what is studied, where it runs in the API, what is published |
+| `/work` | Channels and experiments, one line each, no names |
+| `/api` | What the public API does, getting a key, quickstart, pricing, reference links |
+| `/about` · `/team` · `/contact` | History from product to lab · the founders (`/en/team` is the namecard QR target) · email |
+| `/terms` · `/privacy` | `content/legal/` — URLs fixed, quoted by the Google OAuth consent screen and `sudocut/web` |
+| `/pricing` · `/help/**` | Removed; 307 to `/api` and `/` (`next.config.ts`) |
 
 ---
 
@@ -77,8 +90,16 @@ you ever see them — so ranking only ever judges *design*, never compliance.
 
 ## Status
 
-Skeleton. The brand system is settled and the iteration harness works end to end.
-The site's final layout is what the rounds are for — `r1` is written but not yet run.
+Reorganised from the product's marketing site into the lab's site in 2026-12
+(founder decision). That reorganisation is a founder decision, not a design round: it
+reuses the existing page shells and tokens.
+
+The home statement — public line and mission — is the founders' wording,
+verbatim, and is English in both locales by their choice. `/work` lists only
+work whose finding this site had already published, with no names of people,
+channels, clients or partners (founder ruling, 2026-12-12). The Terms and
+Privacy rewrites went out with the founders' go-ahead and are open for their
+review afterwards; they are not legal advice.
 
 ### Known issues
 
@@ -89,14 +110,16 @@ The site's final layout is what the rounds are for — `r1` is written but not y
   conversion to WOFF2 before launch.
 - **Logo vectors are reconstructed**, not official — rebuilt from the published
   geometry. Exact, but replace them if the originals turn up.
-- **Creator management applications use Google Forms.** Every application link
-  uses `src/content/creator-application.ts`; no environment override is needed.
-  The responses contain personal data. Limit access to the review team and
-  delete application details on request.
-- **The homepage figures are illustrative, not measured.** `14:32 → 10:47` comes
-  from `brand/voice.md`'s examples and is labelled as such on the page. Replace
-  it with a real project's numbers when one is publishable — that would be a
-  much stronger page.
+- **Creator management applications are closed on this site, not at Google.**
+  Every link to the Google Form was removed, but the form itself and its
+  responses (personal data) still exist. Close the form, and delete responses
+  once each application is answered — the Privacy Policy now promises that.
+- **The one published figure is the founders' own.** `4–6h → 1h` on `/research`
+  was measured on a channel the founders operate, with the former web editor,
+  and is labelled so. It is carried over from the old `/about`, not re-measured.
+- **The channel trust band is gone, its data is not.** `src/content/channels.ts`
+  and `public/channels/` stay because `tools/verify-channel-art.mjs` and
+  `tools/tests/` check them; the components that rendered them were removed.
 - **No `Accept-Language` negotiation.** `/` always redirects to `/en`
   (constitution D5), so a Korean visitor lands on English and has to switch.
   Adding negotiation needs a root `middleware.ts`.

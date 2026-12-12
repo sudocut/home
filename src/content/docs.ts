@@ -1,28 +1,28 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { DEFAULT_LOCALE, LOCALES, type Locale } from "@/i18n/config";
 
 /**
- * The markdown document collections. The files in `content/<collection>/<locale>/`
- * ARE the source documents — this module only locates and parses them. Nothing is
+ * The markdown documents. The files in `content/<collection>/<locale>/` ARE the
+ * source documents — this module only locates and parses them. Nothing is
  * duplicated into `messages/`; the page chrome is translated there, the document
  * body is not, because a document is written once in the language it is written
- * in. See `content/help/README.md` for the authoring contract.
+ * in. See `content/legal/README.md` for the authoring contract.
  *
  * Server-only: it reads the filesystem. Every route that uses it is statically
  * prerendered, so the reads happen at build time and never on a request — but
  * `content/**` is traced in next.config.ts anyway so a future dynamic route
  * cannot 500 on a missing file.
  *
- * Two collections, and the difference is the route rather than the parser:
- * `help` is an indexed library at /help/<slug>, `legal` is a fixed pair of
- * documents at /terms and /privacy. Legal pages get their own directory and their
- * own URLs because a terms-of-service link is quoted in places we do not control
- * — an OAuth consent screen, an app store form — and must not move when the help
- * library is reorganised.
+ * One collection today: `legal`, the fixed pair at /terms and /privacy. The
+ * `help` library and its /help routes were removed with the product (founder
+ * decision, 2026-12); the collection parameter stays so a second library is a type change,
+ * not a rewrite. Legal pages have their own URLs because a terms-of-service link
+ * is quoted in places we do not control — an OAuth consent screen, an app store
+ * form — and must not move.
  */
 
-export type Collection = "help" | "legal";
+export type Collection = "legal";
 
 const ROOT = join(process.cwd(), "content");
 
@@ -91,25 +91,6 @@ function readDoc(collection: Collection, locale: Locale, slug: string): Doc | nu
   };
 }
 
-function slugsIn(collection: Collection, locale: Locale): string[] {
-  try {
-    return readdirSync(join(ROOT, collection, locale))
-      .filter((name) => name.endsWith(".md"))
-      .map((name) => name.slice(0, -3));
-  } catch {
-    return [];
-  }
-}
-
-/**
- * Every slug published in any locale. The set is a union, not the default
- * locale's directory, so a document that only exists in Korean is still reachable
- * from the English index rather than silently unpublished.
- */
-export function docSlugs(collection: Collection): string[] {
-  return [...new Set(LOCALES.flatMap((locale) => slugsIn(collection, locale)))].sort();
-}
-
 /**
  * The requested locale's file, or the closest one that exists. Resolution order
  * is: the requested locale, then the default locale, then any remaining locale.
@@ -133,13 +114,4 @@ export function getDoc(collection: Collection, locale: Locale, slug: string): Do
  */
 export function isIsoDate(value: string): boolean {
   return /^\d{4}-\d{2}-\d{2}$/.test(value);
-}
-
-/** The index, sorted by `order` then title. Bodies are not loaded into the list. */
-export function listDocs(collection: Collection, locale: Locale): DocMeta[] {
-  return docSlugs(collection)
-    .map((slug) => getDoc(collection, locale, slug))
-    .filter((doc): doc is Doc => doc !== null)
-    .map(({ body: _body, ...meta }) => meta)
-    .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 }

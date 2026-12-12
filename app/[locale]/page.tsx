@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ChannelTicker } from "@/components/ChannelTicker";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { ActionButton } from "@/components/ActionButton";
 import { ScreenStage } from "@/components/ScreenStage";
-import { WaitlistCta } from "@/components/WaitlistCta";
 import { YouTubeConnect } from "@/components/YouTubeConnect";
+import { TRACKS, type WorkEntry } from "@/content/tracks";
+import { getPathname, Link } from "@/i18n/navigation";
 
 type LocaleParams = { locale: string };
-const WORKFLOW_STEPS = ["edit", "captions", "intro", "shorts", "publish"] as const;
+
+/** How many /work entries the front page previews. */
+const LATEST_WORK = 3;
 
 export async function generateMetadata({
   params,
@@ -19,85 +22,114 @@ export async function generateMetadata({
 }
 
 /**
- * Front page — r7 variant DRIFT.
+ * Front page — the lab (founder decision, 2026-12-11).
  *
- * The one shader in the library whose own clock works.
+ * NOT A DESIGN ROUND. The founders decided the site's reorganisation from a product
+ * site into a lab site as a founder decision that reuses the existing page
+ * shells and tokens. So every block below is a shell that already shipped:
  *
- * `dithering` is procedural — no base image at all — and it reads `u_time` in
- * `main()`, measured at 71.2 mean absolute difference over nine seconds. So this
- * variant runs on `ShaderMount`'s native speed and our pan loop is not involved.
- * That is a real engineering argument: no periodic source to maintain, no wrap to
- * get right, no geometry constraint on the hero's aspect ratio.
+ *   hero        r7 DRIFT — ScreenStage + plate, unchanged (the `dithering`
+ *               screen and its reasoning are documented in ScreenStage.tsx)
+ *   tracks      .sc-numbered, the /about beliefs and /team rules list
+ *   API, work   .sc-deliverable, the band the product page ended on
+ *   YouTube     YouTubeConnect, still last — see below
  *
- * The cost is meaning. It is a beautiful dithered cloud that has nothing to do
- * with audio, video or editing — where the waveform, spectrogram and timeline all
- * show the visitor what the product works on. Restraint is a criterion in this
- * rubric; so is proof.
+ * What went: the upload-to-publish workflow strip, the creator-management
+ * application and its cobalt button, the 7-channel trust band, and the
+ * deliverable section. They described the product.
  *
- * SHARED BY ALL SIX r7 VARIANTS
- * The layout is r6-playhead, unchanged and already chosen. **Only the screen
- * differs**, because the founder asked whether `halftone-dots` was the right
- * shader at all — and a round that also moved the layout could not answer that.
+ * THE ONE COBALT OBJECT on this page is the hero's ActionButton into /research.
+ * The track links, the API link and the work link are monochrome text links.
  *
- * Three variants hold the shader and change the base image; two change the
- * shader; one changes nothing and is the control. That split is the experiment:
- * it separates "which shader" from "which picture", which six free-form designs
- * could not.
- *
- * Every candidate was rendered and measured before it was proposed —
- * `node tools/shader-survey.mjs`. Most of the library never reached the page:
- * `mesh-gradient`, `god-rays`, `metaballs`, `liquid-metal`, `warp`, `voronoi`
- * and the rest blend many colours or glow, and W5 bans blur while W8 bans
- * decorative gradients. They cannot be expressed in a three-colour palette, so
- * they are not taste rejections.
+ * YOUTUBE STAYS LAST. The YouTube API Services audit needs a homepage
+ * screenshot with YouTube branding and the privacy link in one frame (see
+ * YouTubeConnect.tsx). The YouTube connection survives the closure — it lives
+ * in Account at www.sudo-cut.com and is used over the API — so the band stays,
+ * with its copy rewritten for the API, directly above the footer.
  */
 export default async function HomePage({ params }: { params: Promise<LocaleParams> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("home");
-  const application = await getTranslations("creatorApplication");
+  const tracks = await getTranslations("tracks");
+  const closure = await getTranslations("closure");
+  const messages = (await getMessages({ locale })) as unknown as {
+    work: { entries: WorkEntry[] };
+  };
+  const latest = messages.work.entries.slice(0, LATEST_WORK);
 
   return (
     <>
       <ScreenStage screen={{ shader: "dithering", shape: 1, px: 3, scale: 0.55 }}>
         <div className="sc-plate">
           <p className="sc-kicker">{t("kicker")}</p>
-          <h1 className="sc-plate-head">{t("title")}</h1>
-          <p className="sc-qualifier">{t("qualifier")}</p>
-          <div className="sc-hero-workflow">
-            <p className="sc-hero-workflow-label">{t("workflow.label")}</p>
-            <ol className="sc-hero-workflow-list">
-              {WORKFLOW_STEPS.map((step, index) => (
-                <li className="sc-hero-workflow-step" key={step}>
-                  <span className="sc-hero-workflow-number">0{index + 1}</span>
-                  <strong>{t(`workflow.${step}`)}</strong>
-                </li>
-              ))}
-            </ol>
-          </div>
+          {/* The public line and the mission, verbatim. The founders supplied
+              them in English only and asked that the ko page show them
+              untranslated, so the copy declares its own language. */}
+          <h1 className="sc-plate-head" lang={t("statementLang")}>
+            {t("title")}
+          </h1>
+          <p className="sc-qualifier" lang={t("statementLang")}>
+            {t("qualifier")}
+          </p>
           {/* The one cobalt object on this page. */}
-          <WaitlistCta />
+          <div className="sc-wait">
+            <div className="sc-wait-row">
+              <ActionButton href={getPathname({ href: "/research", locale })}>
+                {t("cta")}
+              </ActionButton>
+            </div>
+          </div>
         </div>
       </ScreenStage>
 
-      <section className="sc-wrap sc-deliverable" aria-labelledby="creator-management">
-        <p className="sc-deliverable-label">{application("label")}</p>
-        <h2 className="sc-deliverable-head" id="creator-management">
-          {application("title")}
+      <div className="sc-wrap">
+        <section aria-label={t("tracksLabel")} className="sc-numbered">
+          {TRACKS.map((track) => (
+            <div className="sc-numbered-item" key={track}>
+              <p className="sc-numbered-no">{tracks(`${track}.no`)}</p>
+              <div>
+                <h2>{tracks(`${track}.title`)}</h2>
+                <p>{tracks(`${track}.studies`)}</p>
+                <p>
+                  <Link href={{ pathname: "/research", hash: track }}>{t("trackLink")}</Link>
+                </p>
+              </div>
+            </div>
+          ))}
+        </section>
+      </div>
+
+      <section className="sc-wrap sc-deliverable" aria-labelledby="home-api">
+        <p className="sc-deliverable-label">{t("api.label")}</p>
+        <h2 className="sc-deliverable-head" id="home-api">
+          {t("api.title")}
         </h2>
-        <p className="sc-deliverable-body">{application("body")}</p>
-        <p className="sc-deliverable-body">{application("sponsorships")}</p>
-        <p className="sc-deliverable-body">{application("payment")}</p>
-        <p className="sc-deliverable-body">{application("fit")}</p>
+        <p className="sc-deliverable-body">{t("api.body")}</p>
+        <p className="sc-deliverable-body">{closure("notice")}</p>
+        <p className="sc-deliverable-body">
+          <Link href="/api">{t("api.link")}</Link>
+        </p>
       </section>
 
-      {/* Constitution D8 — the only other motion on the page. */}
-      <ChannelTicker pitch={7} />
-
-      <section className="sc-wrap sc-deliverable">
-        <p className="sc-deliverable-label">{t("deliverableLabel")}</p>
-        <h2 className="sc-deliverable-head">{t("deliverableTitle")}</h2>
-        <p className="sc-deliverable-body">{t("deliverable")}</p>
+      <section className="sc-wrap sc-deliverable" aria-labelledby="home-work">
+        <p className="sc-deliverable-label" id="home-work">
+          {t("work.label")}
+        </p>
+        <ul className="sc-rows">
+          {latest.map((entry) => (
+            <li key={entry.name}>
+              <span className="sc-k">{entry.track}</span>
+              <span>
+                {entry.name}
+                <span className="sc-sub">{entry.finding}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className="sc-deliverable-body">
+          <Link href="/work">{t("work.link")}</Link>
+        </p>
       </section>
 
       {/* Last band before the footer, and that adjacency is the point — see the
