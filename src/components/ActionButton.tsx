@@ -26,12 +26,10 @@ export type ActionButtonProps = {
  * the hard 6px/9px zero-blur offset shadow with the paired lift, which is the
  * house signature (BRAND-KIT §7). Never a blurred shadow.
  *
- * UNUSED as of the r4 port (2026-07-27). The winning variant's only action is the
- * waitlist link inside WaitlistCta, so nothing renders this today. It was
- * pointing at `.sc-action`, a class the port removed, which would have rendered
- * an unstyled link the first time anyone reached for it — repointed at .sc-btn
- * rather than left as a trap. Delete it, Prose, and Section together if the next
- * round confirms they are not coming back.
+ * Used again since the lab reorganisation (founder decision, 2026-12): the home hero's
+ * link into /research and the /api page's "create an API key" are the only two,
+ * one per page. External targets (the web app's Account page) open in the same
+ * tab on purpose — it is the next step of the same task, not a side trip.
  */
 export function ActionButton({ href, children }: ActionButtonProps) {
   return (

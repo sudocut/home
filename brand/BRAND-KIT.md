@@ -2,6 +2,11 @@
 
 **v2.0 · 2026-07-26** · supersedes the Option H PDF exploration
 
+> Written for the editing product. Since 2026-12 SudoCut is a media
+> research lab; the visual system below is unchanged and still applies. The
+> product-voice examples, and the `sudo rm` line quoted from soul.md, may change
+> when soul.md is replaced by the lab charter. See `voice.md`.
+
 > `sudo rm the boring parts.`
 
 ---
@@ -360,12 +365,13 @@ editing the value and re-running `node tools/build-tokens.mjs`.
 
 ## 15. Domain and contact
 
-The domain is **`sudo-cut.com`** — founder, 2026-07-27. `www.sudo-cut.com` is the
-product; the company site this repo builds goes on a subdomain.
+The domain is **`sudo-cut.com`** — founder, 2026-07-27. `www.sudo-cut.com` was the
+product; the company site this repo builds goes on a subdomain. Since 2026-12 `www.sudo-cut.com` keeps only sign-in, Account and Billing,
+`api.sudo-cut.com` is the public API, and `company.sudo-cut.com` is the lab's site.
 
 | Address | Status |
 |---|---|
-| `support@sudo-cut.com` | **Confirmed** — founder, 2026-07-27. The contact page address, and where waitlist submissions are delivered. |
+| `support@sudo-cut.com` | **Confirmed** — founder, 2026-07-27. The contact page address, and since the web editor closed the only route for file-restore and deletion requests. |
 
 **This supersedes `sudocut.io`,** which every earlier version of this section
 recorded as the domain. That came from the Option H exploration — page 9 footer

@@ -10,16 +10,14 @@ import { Link } from "@/i18n/navigation";
  * or leave it unreachable, it is linked here. If the next round decides the
  * waitlist is the only way in, delete the route and this link together.
  *
- * /help is linked here for the same reason, and deliberately NOT in the header:
- * the r4 winner's nav is a wordmark and three links, and adding a fourth is a
- * change to a ranked decision, not a port detail. Help documents are shared as
- * direct links anyway. Promoting /help into the nav is a round or a founder
- * call — see design/README.md.
+ * /about is linked here, not in the header, since the lab reorganisation
+ * (founder decision, 2026-12): the header carries the lab's four sections, and /about
+ * took /help's footer slot when the product help library was removed.
  *
- * r6 moved the waitlist's PRIVACY LINE here. The founder asked for less text on
- * the front page and that line is not the important message — but it is a promise
- * about what we do with an address, so it moves rather than goes. Cutting copy is
- * allowed to cost words; it is not allowed to cost a commitment.
+ * r6 put the waitlist's (later the creator application's) PRIVACY LINE here.
+ * Applications closed with the reorganisation, so the line went with them; the
+ * commitment it made now lives in the Privacy Policy's section on applications
+ * already received, which still applies.
  *
  * /terms and /privacy are here for a reason that is not taste: Google's OAuth
  * consent screen records both URLs and requires them to be reachable from the
@@ -44,12 +42,11 @@ export function Footer() {
         <span className="sc-wordmark">SudoCut</span>
         <span className="sc-foot-tag">{t("tagline")}</span>
         <nav aria-label={t("linksLabel")} className="sc-foot-links">
-          <Link href="/help">{nav("help")}</Link>
+          <Link href="/about">{nav("about")}</Link>
           <Link href="/contact">{nav("contact")}</Link>
           <Link href="/terms">{nav("terms")}</Link>
           <Link href="/privacy">{nav("privacy")}</Link>
         </nav>
-        <span className="sc-foot-privacy">{t("privacy")}</span>
         <span className="sc-foot-fine">{t("rights", { year })}</span>
       </div>
     </footer>

@@ -15,11 +15,15 @@ import { useTranslations } from "next-intl";
  * tail carries both, and a full-page capture obviously does. Moving this band
  * up the page does not break the layout — it breaks the evidence.
  *
- * The second reason is the developer policies: a page that shows YouTube
- * content has to display YouTube Brand Features so that "YouTube is the source
- * of the relevant content" is clear. The trust band above already shows six
- * channels' profile images and links to them, and until now this page named
- * YouTube in body copy and nowhere else.
+ * The second reason is the developer policies: a page that names a YouTube
+ * feature has to display YouTube Brand Features so that the integration is
+ * clear. (The channel trust band that also linked to YouTube was removed with
+ * the product home page in the lab reorganisation, 2026-12.)
+ *
+ * AFTER THE WEB EDITOR CLOSED (2026-12). The YouTube connection is kept: it is
+ * made in Account at www.sudo-cut.com and used over the API. So this band stays
+ * on the lab home page, last, with copy that describes the API rather than the
+ * editor.
  *
  * WHICH LOGO, AND WHY IT IS NOT A CHOICE. The standard YouTube logo, because
  * the branding guidelines reserve "Developed with YouTube" for an application
@@ -36,8 +40,8 @@ import { useTranslations } from "next-intl";
  * not a guessed route inside the app: this repository is the company site and
  * cannot verify a path in sudocut/web.
  *
- * NO COBALT HERE. The one point colour on this page stays on the waitlist
- * button in the hero (S1). This band is ink on paper plus one third-party file
+ * NO COBALT HERE. The one point colour on this page stays on the hero's
+ * ActionButton into /research. This band is ink on paper plus one third-party file
  * that brings its own pixels, exactly as D8 already allows for the channel
  * avatars and D12 now allows for this.
  */

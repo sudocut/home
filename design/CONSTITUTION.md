@@ -72,7 +72,9 @@ home, English in parallel"*; the founder has ruled English first, Korean second.
 The founder outranks every document here, so the rule stands — but soul.md is the
 constitution and lives in `sudocut/meta`, where it says *"when our behavior needs
 correcting, we correct this."* **Right now this repo and soul.md disagree.** Until
-soul.md is updated, that gap is real and is tracked in `docs/open-questions.md`.
+soul.md is updated, that gap is real. (It was said to be tracked in
+`docs/open-questions.md`, which was never created; soul.md is now being replaced
+by a lab charter, which is where to settle it.)
 
 Consequence: `en` is the default locale, `ko` secondary. Korean copy is still
 written as Korean, never machine-translated English.

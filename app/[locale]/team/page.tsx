@@ -5,7 +5,12 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 type LocaleParams = { locale: string };
 
 const PEOPLE = ["jonghyun", "jiho"] as const;
-const RULES = ["one", "two", "three", "four"] as const;
+// Two of the four r4 rules. "We are not artists" and "AI proposes, humans
+// decide" were rules about the editing product ("every cut SudoCut makes",
+// "we've built the wrong product") and went with it in the lab reorganisation
+// (2026-12). The two that remain are about how the founders work, not about
+// a product. New lab rules are the founders' to write, not this file's.
+const RULES = ["one", "two"] as const;
 const PERSON_PHOTOS: Partial<Record<(typeof PEOPLE)[number], string>> = {
   jonghyun: "/team/jonghyunpark-cutout.webp",
   jiho: "/team/jihoyang-cutout.webp",

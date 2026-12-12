@@ -446,6 +446,12 @@ textarea {
   padding-bottom: 88px;
 }
 
+/* When the foot link follows a numbered list directly (/about, /contact) there
+   is no card between them to supply the gap, so the link would sit on the rule. */
+.sc-numbered + .sc-more {
+  padding-top: 40px;
+}
+
 .sc-more a {
   font-family: var(--sc-mono);
   font-size: 14px;
@@ -706,6 +712,21 @@ textarea {
   margin-top: 20px;
   font-size: 14px;
   max-width: var(--sc-measure);
+}
+
+/* An API call named in running copy on /api — method and path, one per line.
+   Same face and tint as .sc-doc code, set as a block so a long path wraps on
+   its own line instead of breaking the sentence above it. */
+.sc-endpoint {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 6px;
+  padding: 0.1em 0.35em;
+  background: var(--sc-hover);
+  font-family: var(--sc-mono);
+  font-size: 13px;
+  overflow-wrap: anywhere;
 }
 
 .sc-caveat--mono {

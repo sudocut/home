@@ -1,6 +1,17 @@
 # Working in sudocut/home
 
-The SudoCut **company website**. Not the product app (that's `sudocut/web`).
+The SudoCut **company website** — since 2026-12 the site of SudoCut the media
+research lab (founder decision: Home, Research, Work, API, Team, Contact, Terms,
+Privacy). Not the account app (that's `sudocut/web`, now sign-in, Account and
+Billing only) and not the API (`api.sudo-cut.com`).
+
+Wording only the founders can supply — the home statement (public line and
+mission, English in both locales by their choice), dates, what `/work` may name,
+retention periods, prices — is never written by guessing. While it is missing,
+the copy value reads `TODO(founder): …`, and nothing is published while any
+remain: `grep -rn 'TODO(founder)' messages/ content/` must be empty.
+`/work` names no people, channels, clients or partners, and each finding must be
+something this site has already published.
 
 ## Authority order — settled, do not re-litigate
 
@@ -38,8 +49,9 @@ an existing token — never hand-pick a hex.
 - **Three typefaces:** Hahmlet (display) · SUIT (UI/Korean) · Jost (numerals).
   **Never IBM Plex** — it cannot set Hangul, and Korean is a shipped locale.
 - **English first, Korean second** (constitution D5, founder 2026-07-26 — this
-  REVERSES soul.md's "Korean-first is our home"; the gap is tracked in
-  `docs/open-questions.md`). `en` is the default locale; copy lives in
+  REVERSES soul.md's "Korean-first is our home"; soul.md is being replaced by
+  a lab charter — `docs/open-questions.md` was cited here
+  for this gap but never existed). `en` is the default locale; copy lives in
   `messages/`, never hardcoded in components. Korean is written as Korean.
 - **Paper texture shader: measured settings only** (constitution D6, rewritten
   2026-07-27). `paperTexture` via `--sc-paper-fibre` / `--sc-paper-lit`, contrast

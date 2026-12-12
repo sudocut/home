@@ -1,16 +1,17 @@
 {
   "meta": {
-    "title": "SudoCut — Edit and publish in one place",
+    "title": "SudoCut — Media research lab",
     "titleTemplate": "{page} — SudoCut",
-    "description": "Edit videos, add captions and intros, create Shorts, and upload to YouTube in one SudoCut workflow."
+    "description": "SudoCut is a media research lab that uses AI, with three research tracks: AI editing, overlay motion graphics and video generation. The SudoCut API stays open as a public API."
   },
   "nav": {
     "skipToContent": "Skip to content",
     "home": "Home",
+    "research": "Research",
+    "work": "Work",
+    "api": "API",
     "about": "About",
     "team": "Team",
-    "pricing": "Pricing",
-    "help": "Help",
     "contact": "Contact",
     "terms": "Terms",
     "privacy": "Privacy",
@@ -18,79 +19,235 @@
     "language": {
       "ko": "한국어",
       "en": "English"
-    },
-    "apply": "Creator application"
+    }
   },
   "footer": {
-    "tagline": "Get your recorded videos published on time.",
+    "tagline": "A media research lab that uses AI.",
     "rights": "© {year} SudoCut",
-    "linksLabel": "Footer",
-    "privacy": "Application details are used to review your creator management application and contact you. You can request deletion at support@sudo-cut.com."
+    "linksLabel": "Footer"
+  },
+  "closure": {
+    "notice": "The hosted web editor at www.sudo-cut.com closed on 2026-12-13. The API stays open.",
+    "files": "Need files from a project you made in the web editor? Write to support@sudo-cut.com from the email address on your account."
   },
   "home": {
-    "kicker": "From podcasts and interviews to solo videos",
-    "title": "Finished recording.\nStill not published?",
-    "qualifier": "Finish everything that follows a recording in one place: SudoCut.",
-    "workflow": {
-      "label": "Inside SudoCut",
-      "edit": "Edit",
-      "captions": "Captions",
-      "intro": "Intro",
-      "shorts": "Shorts",
-      "publish": "YouTube upload"
+    "kicker": "SudoCut · Media research lab",
+    "title": "We research how AI makes media.",
+    "qualifier": "Find out what AI can take over in making video, so people can spend their time on the ideas.",
+    "cta": "See the research →",
+    "tracksLabel": "Research tracks",
+    "trackLink": "Read about this track →",
+    "api": {
+      "label": "Public API",
+      "title": "The editing pipeline stays open as an API.",
+      "body": "The web editor has closed. The API that ran behind it is still up: upload footage, start a project, and download the result.",
+      "link": "API, pricing and quickstart →"
     },
-    "deliverableLabel": "What you get",
-    "deliverableTitle": "Review and change every cut.",
-    "deliverable": "Get an MP4 and a Premiere or Final Cut project. Every cut can be inspected.",
-    "channels": {
-      "label": "Publishing with SudoCut",
-      "count": "7 channels",
-      "note": "Channel links · shown profile images are cleared for this site."
+    "work": {
+      "label": "Latest work",
+      "link": "All work →"
     },
     "youtube": {
       "label": "YouTube integration",
-      "title": "Publish the edit you approved to your channel.",
-      "body": "Connect your YouTube channel and send the finished video with the title, description, and visibility you set. Uploads are private by default.",
-      "note": "Channel connection is optional. You can still download the MP4 and project file.",
+      "title": "Publish to a channel you connected.",
+      "body": "Connect a YouTube channel from your account at www.sudo-cut.com. A finished video is uploaded to it only when you ask, with the title, description and visibility you set. Uploads are private by default.",
+      "note": "Connecting a channel is optional. Without one, you download the finished video instead.",
       "logoAlt": "YouTube",
       "newTab": "(opens youtube.com in a new tab)"
+    },
+    "statementLang": "en"
+  },
+  "tracks": {
+    "editing": {
+      "no": "01",
+      "title": "AI editing",
+      "studies": "Cut and multicam decisions, learning an editor's style, and selecting shorts from long footage."
+    },
+    "motion": {
+      "no": "02",
+      "title": "Overlay motion graphics",
+      "studies": "Captions, titles, intros and other motion laid over footage."
+    },
+    "generation": {
+      "no": "03",
+      "title": "Video generation",
+      "studies": "Generated video: research-paper explainers, short drama and produced pieces."
+    }
+  },
+  "research": {
+    "kicker": "Research",
+    "title": "Three research tracks.",
+    "lede": "Each track says what we study, where it already runs in the public API, and what we have published from it. Where nothing has been published, the page says so.",
+    "trackLabel": "Track {no}",
+    "rows": {
+      "studies": "What we study",
+      "api": "In the API",
+      "results": "Published"
+    },
+    "editing": {
+      "api": "Automatic cuts that remove pauses and filler words, multicam angle choices, subtitles, and shorts selected from the same source.",
+      "results": "One figure, shown below.",
+      "proof": {
+        "label": "Editing time",
+        "mark": "4–6h → 1h",
+        "claim": "One episode's editing time dropped to about one hour.",
+        "detail": "A full episode used to take about 4–6 hours to edit. With the SudoCut editor, the rough cut and cleanup pass took about one hour.",
+        "tagline": "Measured on a channel we operate, with the former web editor"
+      }
+    },
+    "motion": {
+      "api": "Animated captions and titles on generated shorts, and intro candidates for a project.",
+      "results": "Nothing published from this track yet."
+    },
+    "generation": {
+      "api": "Not part of the public API. The hosted Paper2Video service has closed; the research behind it continues in this track.",
+      "results": "Nothing published from this track yet."
+    },
+    "footNote": "Questions about the research: support@sudo-cut.com"
+  },
+  "work": {
+    "kicker": "Work",
+    "title": "Channels and experiments.",
+    "lede": "What the lab runs, each with one line on what it showed. Only work with a finding we have already published is listed, and no channel, person or partner is named.",
+    "tableLabel": "Channels and experiments",
+    "columns": {
+      "track": "Track",
+      "name": "Channel or experiment",
+      "finding": "Finding"
+    },
+    "entries": [
+      {
+        "track": "AI editing",
+        "name": "A channel the founders operate",
+        "finding": "With the SudoCut editor, one episode's editing time dropped from about 4–6 hours to about one hour."
+      },
+      {
+        "track": "AI editing",
+        "name": "AI-edited and human-edited uploads, compared (internal test)",
+        "finding": "The AI-edited uploads matched the human-edited ones on views, though producers who knew an edit was AI-made were never satisfied with it."
+      }
+    ],
+    "footNote": "Work without a published finding is not listed here."
+  },
+  "api": {
+    "kicker": "API",
+    "title": "The SudoCut API.",
+    "lede": "The editing pipeline that ran behind the web editor is open as a public API. You use the website only to sign in, create a key and add credits. Everything else happens over HTTP.",
+    "cta": "Create an API key →",
+    "does": {
+      "title": "WHAT IT DOES",
+      "edit": {
+        "key": "Edit",
+        "value": "Cut a long recording into an edit: pauses and filler words removed, multicam angles chosen, subtitles prepared."
+      },
+      "input": {
+        "key": "Input",
+        "value": "Upload a file, or send a YouTube link and let the API fetch it."
+      },
+      "output": {
+        "key": "Output",
+        "value": "A rendered MP4, caption files, and a Premiere project package."
+      },
+      "shorts": {
+        "key": "Shorts and intros",
+        "value": "Vertical shorts with captions and titles from the same source, and intro candidates."
+      },
+      "youtube": {
+        "key": "YouTube",
+        "value": "Upload a finished video to a YouTube channel you connected in Account."
+      }
+    },
+    "key": {
+      "title": "GET A KEY",
+      "one": {
+        "key": "1",
+        "value": "Sign in at www.sudo-cut.com with Google."
+      },
+      "two": {
+        "key": "2",
+        "value": "Open Account and create an API key. It is shown once, so copy it then."
+      },
+      "three": {
+        "key": "3",
+        "value": "Send it on every request as Authorization: Bearer sk_…. Your account has one key at a time; regenerating it stops the old one immediately."
+      }
+    },
+    "quickstart": {
+      "title": "QUICKSTART",
+      "upload": "Upload the recording. Ask for presigned upload URLs, upload the parts, then complete the upload. For a YouTube link, start a fetch and poll it instead.",
+      "create": "Create a project from the uploaded source. cut_mode and language are required.",
+      "poll": "Poll the project's status until the automatic steps are done.",
+      "review": "Read the proposed cuts, submit your review, then finalize.",
+      "download": "Download the final MP4.",
+      "note": "This outline follows the API's own README. Field names, responses and every other endpoint are in the reference — check it before you build on this."
+    },
+    "pricing": {
+      "title": "PRICING",
+      "columns": {
+        "item": "Item",
+        "rate": "Rate"
+      },
+      "rows": [
+        {
+          "item": "Credit",
+          "rate": "1 credit = US$0.01",
+          "sub": ""
+        },
+        {
+          "item": "Editing",
+          "rate": "8 credits per minute of source audio",
+          "sub": "List rate 20 credits per minute"
+        },
+        {
+          "item": "Shorts",
+          "rate": "8 credits per minute of main audio",
+          "sub": "Held when a run starts, returned in full if it fails or is canceled"
+        },
+        {
+          "item": "Top-ups",
+          "rate": "From US$10",
+          "sub": "In Billing at www.sudo-cut.com. Credits do not expire."
+        }
+      ],
+      "caveat": "Rates as set in the API and shown in Billing on 2026-12-11. If they ever differ, the rate shown in Billing is the one you are charged."
+    },
+    "reference": {
+      "title": "REFERENCE",
+      "docs": "Interactive reference",
+      "openapi": "OpenAPI schema"
     }
   },
   "about": {
-    "kicker": "Why we exist",
-    "title": "Editing is the work. Scrubbing dead air isn't.",
-    "lede": "A recurring podcast or interview show records for hours, then one producer spends hours more cutting what nobody wanted to hear. It is slow, repetitive, and not where the creator's judgment matters most. SudoCut removes that repetitive first pass.",
-    "beliefsLabel": "What we believe",
-    "beliefs": {
+    "kicker": "About",
+    "title": "From an editing product to a research lab.",
+    "lede": "SudoCut started in January 2026 as an AI video editor. In December 2026 the founders made it a media research lab: the hosted editor closed, its API stayed open, and the work moved to research on editing, motion graphics and generated video.",
+    "historyLabel": "History",
+    "history": {
       "one": {
         "no": "01",
-        "title": "Late is a cost too.",
-        "copy": "An informational episode loses value every day it waits. Editing polish has no natural end point, so a show that chases it publishes less. Cutting the finishing time changes what gets published, not just what it costs."
+        "when": "2026-01",
+        "title": "Started with editing.",
+        "copy": "Jong Hyun started building after trying the AI editing tools on the market and finishing none of an episode with them."
       },
       "two": {
         "no": "02",
-        "title": "The editor's taste is not the ground truth.",
-        "copy": "Every other tool makes a human editor faster and asks the editor to approve the result. We are judged by the published episode instead. In our own tests producers were never satisfied with an edit they knew was AI-made — and the AI-edited uploads matched the human-edited ones on views anyway."
+        "when": "2026",
+        "title": "A hosted web editor.",
+        "copy": "SudoCut ran as a closed-beta web app at www.sudo-cut.com: upload a recording, review the cuts, download an MP4 and a project file, publish to YouTube."
       },
       "three": {
         "no": "03",
-        "title": "Nothing is a black box.",
-        "copy": "Every cut can be inspected and put back. You get a Premiere or Final Cut project alongside the MP4, so the channel keeps control — as an option, not as a required human finishing pass."
+        "when": "2026-12",
+        "title": "A media research lab.",
+        "copy": "The web editor closed and its API stayed open as a public API. The lab works in three tracks: AI editing, overlay motion graphics and video generation."
       }
     },
-    "proof": {
-      "label": "Editing time",
-      "mark": "4–6h → 1h",
-      "claim": "One episode's editing time dropped to about one hour.",
-      "detail": "A full episode used to take about 4–6 hours to edit. With SudoCut, the rough cut and cleanup pass took about one hour. The human work stays. We reduce the repetitive cut cleanup so editors can focus on the parts that matter.",
-      "tagline": "Based on a channel we operate"
-    },
-    "more": "Apply for creator management →"
+    "more": "See the research tracks →"
   },
   "team": {
     "kicker": "The team",
     "title": "Two founders. Both write the code.",
-    "lede": "We met in June 2025 at the Hugging Face LeRobot Worldwide Hackathon in Seoul — Jong Hyun ran the Seoul site, Jiho competed in it. Both of us have been full-time on SudoCut since June 2026.",
+    "lede": "We met in June 2025 at the Hugging Face LeRobot Worldwide Hackathon in Seoul — Jong Hyun ran the Seoul site, Jiho competed in it. Both of us have worked full-time at SudoCut since June 2026.",
     "peopleLabel": "Founders",
     "linksLabel": "Links for {name}",
     "links": {
@@ -102,122 +259,28 @@
       "jonghyun": {
         "name": "Jong Hyun Park",
         "role": "Co-founder",
-        "copy": "Built the first prototypes, and runs the channel they are tested on — an AI podcast channel of 1.5 years, 10K+ subscribers and over a million views. Started SudoCut in January 2026 after trying the AI editing tools on the market and finishing none of an episode with them."
+        "copy": "Built the first prototypes, and runs the channel they were tested on — an AI podcast channel of 1.5 years, 10K+ subscribers and over a million views. Started SudoCut in January 2026 after trying the AI editing tools on the market and finishing none of an episode with them."
       },
       "jiho": {
         "name": "Jiho Yang",
         "role": "Co-founder",
-        "copy": "Built products at several startups.\nStudied mathematics at HKUST, and now builds SudoCut full-time.\nUsually replies to work-related messages within 30 minutes."
+        "copy": "Built products at several startups.\nStudied mathematics at HKUST, and now works on SudoCut full-time.\nUsually replies to work-related messages within 30 minutes."
       }
     },
     "rulesLabel": "How we decide",
     "rules": {
       "one": {
         "no": "01",
-        "title": "We are not artists.",
-        "copy": "There is art in editing. Our part of it isn't the art. We remove a chore so the creator's part can start sooner, and we don't confuse the two."
-      },
-      "two": {
-        "no": "02",
         "title": "Direction over perfection.",
         "copy": "A cut that ships this week beats a perfect pipeline next year. We pick a direction, move, and let real footage correct us."
       },
-      "three": {
-        "no": "03",
+      "two": {
+        "no": "02",
         "title": "Honesty over polish.",
         "copy": "If the cut is wrong, we say it's wrong. Demos show real footage and real numbers, including the ones that don't flatter us."
-      },
-      "four": {
-        "no": "04",
-        "title": "AI proposes, humans decide.",
-        "copy": "Every cut SudoCut makes is a suggestion on a timeline the creator still owns. The moment the tool decides instead of proposing, we've built the wrong product."
       }
     },
     "note": "We are two. Jinho Kim produces the YouTube channel and Jiyun Lee, a professional video creator, advises on editing — neither has written product code, and neither is listed here because that is their call to make, not ours."
-  },
-  "pricing": {
-    "kicker": "Pricing",
-    "title": "Build your channel with us.",
-    "lede": "SudoCut is open. Apply for creator management with sponsorship-based support, or purchase credits for editing. Future subscription targets are shown separately below.",
-    "now": {
-      "label": "Available options",
-      "title": "Creator management and editing credits",
-      "when": "Service open",
-      "access": {
-        "key": "Access",
-        "value": "Apply for filming guidance, editing, channel management, and growth support."
-      },
-      "topups": {
-        "key": "Top-ups",
-        "before": "Pay for editing directly with one-time credit packs at ",
-        "rate": "₩100",
-        "after": " per raw minute.",
-        "packs": ["300분 ₩30,000", "600분 ₩60,000", "1,200분 ₩120,000"]
-      },
-      "management": {
-        "key": "Sponsorships",
-        "value": "We help find sponsorship opportunities and take a commission when sponsorship revenue is earned."
-      }
-    },
-    "launch": {
-      "label": "Launch pricing target",
-      "title": "At launch — target Q4 2026",
-      "when": "Korea · a target, not a date",
-      "columns": {
-        "tier": "Tier",
-        "price": "Price",
-        "included": "Included raw time"
-      },
-      "tiers": [
-        {
-          "name": "Free",
-          "price": "₩0",
-          "included": "60 min/mo",
-          "sub": "+ 600 min one-time grant"
-        },
-        {
-          "name": "Starter",
-          "price": "₩14,900",
-          "included": "600 min (10h)",
-          "sub": ""
-        },
-        {
-          "name": "Pro",
-          "price": "₩49,000",
-          "included": "1,200 min (20h)",
-          "sub": ""
-        },
-        {
-          "name": "Studio",
-          "price": "₩149,000",
-          "included": "3,600 min (60h)",
-          "sub": ""
-        },
-        {
-          "name": "Managed",
-          "price": "₩299,000",
-          "included": "3,600 min (60h)",
-          "sub": "publish-ready · human QC · priority"
-        }
-      ],
-      "overageBefore": "Overage ",
-      "overageRate": "₩100",
-      "overageAfter": "/raw-min on every tier. Re-processing the same source is free.",
-      "target": "This card is a target. Nothing here can be bought today."
-    },
-    "footNote": "Creator management applications are open. Tell us about your content through the application form.",
-    "apply": "Apply for creator management →"
-  },
-  "help": {
-    "kicker": "Help",
-    "title": "Help documents.",
-    "lede": "Short documents about how SudoCut works. Each one has its own link, so we can send you straight to the answer.",
-    "listLabel": "Help documents",
-    "updated": "Updated",
-    "empty": "No documents are published yet.",
-    "footNote": "Can't find it here? Email support@sudo-cut.com.",
-    "back": "← All help documents",
-    "fallback": "This document hasn't been translated yet. Showing the {language} version."
   },
   "legal": {
     "kicker": "Legal",
@@ -227,24 +290,15 @@
   "contact": {
     "kicker": "Contact",
     "title": "Talk to us.",
-    "lede": "For creator management, tell us about your story through the application form. For other questions, email us.",
+    "lede": "Questions about the research, the API or your account: email us.",
     "emailLabel": "Email",
     "email": "support@sudo-cut.com",
-    "note": "Please use the application form for creator management requests.",
-    "apply": "Apply for creator management →"
+    "note": "To get files back from the closed web editor, or to have your data deleted, write from the email address on your SudoCut account.",
+    "more": "Using the API? Pricing and quickstart →"
   },
   "notFound": {
     "title": "That page isn't here.",
     "body": "The link may be old, or the page may have moved.",
     "back": "Back to the front page"
-  },
-  "creatorApplication": {
-    "label": "Creator management · Applications open",
-    "submit": "Apply now →",
-    "title": "You bring the story. We help build the channel.",
-    "body": "From filming guidance and editing to channel management and growth support, we handle the work around your content. You focus on recording and telling your story.",
-    "sponsorships": "Our team has experience working on sponsorships with OpenAI, NVIDIA, Samsung Electronics, and more. We also help you find sponsorship opportunities.",
-    "payment": "With the sponsorship-based option, we take a commission when you earn sponsorship revenue. Prefer to pay for editing directly? You can purchase editing credits instead.",
-    "fit": "Have a story worth sharing and the commitment to keep creating? Tell us what you want to make. You do not need an existing channel or professional equipment."
   }
 }
