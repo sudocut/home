@@ -2,7 +2,7 @@
   "meta": {
     "title": "SudoCut — Media research lab",
     "titleTemplate": "{page} — SudoCut",
-    "description": "SudoCut is a media research lab that uses AI, with three research tracks: AI editing, overlay motion graphics and video generation. The SudoCut API stays open as a public API."
+    "description": "SudoCut is a media research lab that uses AI. Our own short-form channels in Japanese, Korean and English, and the channels our editing line works on."
   },
   "nav": {
     "skipToContent": "Skip to content",
@@ -34,27 +34,9 @@
     "kicker": "SudoCut · Media research lab",
     "title": "We research how AI makes media.",
     "qualifier": "Find out what AI can take over in making video, so people can spend their time on the ideas.",
-    "cta": "See the research →",
+    "cta": "See our channels →",
     "tracksLabel": "Research tracks",
     "trackLink": "Read about this track →",
-    "api": {
-      "label": "Public API",
-      "title": "The editing pipeline stays open as an API.",
-      "body": "The web editor has closed. The API that ran behind it is still up: upload footage, start a project, and download the result.",
-      "link": "API, pricing and quickstart →"
-    },
-    "work": {
-      "label": "Latest work",
-      "link": "All work →"
-    },
-    "youtube": {
-      "label": "YouTube integration",
-      "title": "Publish to a channel you connected.",
-      "body": "Connect a YouTube channel from your account at www.sudo-cut.com. A finished video is uploaded to it only when you ask, with the title, description and visibility you set. Uploads are private by default.",
-      "note": "Connecting a channel is optional. Without one, you download the finished video instead.",
-      "logoAlt": "YouTube",
-      "newTab": "(opens youtube.com in a new tab)"
-    },
     "statementLang": "en"
   },
   "tracks": {
@@ -108,7 +90,7 @@
   "work": {
     "kicker": "Work",
     "title": "Channels and experiments.",
-    "lede": "What the lab runs, each with one line on what it showed. Only work with a finding we have already published is listed, and no channel, person or partner is named.",
+    "lede": "The channels we run ourselves, the channels our editing line works on, and what we have learned from them. Numbers are dated snapshots from the platforms.",
     "tableLabel": "Channels and experiments",
     "columns": {
       "track": "Track",
@@ -127,7 +109,37 @@
         "finding": "The AI-edited uploads matched the human-edited ones on views, though producers who knew an edit was AI-made were never satisfied with it."
       }
     ],
-    "footNote": "Work without a published finding is not listed here."
+    "footNote": "Numbers change every day; each table says when it was taken.",
+    "own": {
+      "title": "OUR CHANNELS",
+      "when": "as of {asOf}",
+      "columns": {
+        "name": "Brand",
+        "lang": "Language",
+        "platforms": "Platforms",
+        "followers": "Followers",
+        "views": "Views · 30 days"
+      }
+    },
+    "partners": {
+      "title": "CHANNELS OUR EDITING LINE WORKS ON",
+      "when": "YouTube, {date}",
+      "columns": {
+        "name": "Channel",
+        "subscribers": "Subscribers",
+        "views": "Channel views",
+        "videos": "Videos"
+      },
+      "note": "These are each channel's own totals, not views of our edits."
+    },
+    "findings": {
+      "title": "FINDINGS"
+    },
+    "platform": {
+      "instagram": "Instagram",
+      "youtube": "YouTube",
+      "facebook": "Facebook"
+    }
   },
   "api": {
     "kicker": "API",
@@ -300,5 +312,40 @@
     "title": "That page isn't here.",
     "body": "The link may be old, or the page may have moved.",
     "back": "Back to the front page"
+  },
+  "showcase": {
+    "label": "Our channels in numbers",
+    "title": "Videos people actually watch.",
+    "stats": {
+      "views": "Views in 30 days",
+      "followers": "Followers",
+      "followersNote": "×{times} since {from}",
+      "bestDay": "Views in a single day",
+      "languages": "Languages"
+    },
+    "source": "Short-form channels we run ourselves on Instagram, YouTube and Facebook. From the platforms' own statistics, as of {asOf}; the newest day is still being counted.",
+    "lang": {
+      "ja": "Japanese",
+      "ko": "Korean",
+      "en": "English"
+    },
+    "own": {
+      "label": "Our channels",
+      "count": "{brands} brands · {channels} accounts · {languages} languages",
+      "views": "{n} views",
+      "note": "Each tile opens the brand's main account. Views over the last 30 days, all platforms."
+    },
+    "videos": {
+      "label": "Recent uploads",
+      "count": "up to {n} views",
+      "views": "{n} views",
+      "note": "The most-viewed recent uploads from channels our editing line works on. View counts from YouTube, {date}."
+    },
+    "partners": {
+      "label": "Channels our editing line works on",
+      "count": "{channels} channels · {subscribers} subscribers combined",
+      "subscribers": "{n} subscribers",
+      "note": "Subscriber counts as YouTube shows them, {date}. The channels' own numbers, not ours. Profile pictures only where their use was cleared."
+    }
   }
 }

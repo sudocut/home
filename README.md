@@ -12,9 +12,9 @@ in [`sudocut/meta`](https://github.com/sudocut/meta).
 
 | Route | What it is |
 |---|---|
-| `/{en,ko}` | The lab: statement, the three research tracks, the API, latest work, YouTube integration band |
+| `/{en,ko}` | The lab: statement, our channels' numbers, three scrolling bands (our channels, recent uploads, partner channels), the three research tracks |
 | `/research` | The three tracks — what is studied, where it runs in the API, what is published |
-| `/work` | Channels and experiments, one line each, no names |
+| `/work` | Our channels and the channels our editing line works on, with dated numbers, and the published findings |
 | `/api` | What the public API does, getting a key, quickstart, pricing, reference links |
 | `/about` · `/team` · `/contact` | History from product to lab · the founders (`/en/team` is the namecard QR target) · email |
 | `/terms` · `/privacy` | `content/legal/` — URLs fixed, quoted by the Google OAuth consent screen and `sudocut/web` |
@@ -95,9 +95,11 @@ Reorganised from the product's marketing site into the lab's site in 2026-12
 reuses the existing page shells and tokens.
 
 The home statement — public line and mission — is the founders' wording,
-verbatim, and is English in both locales by their choice. `/work` lists only
-work whose finding this site had already published, with no names of people,
-channels, clients or partners (founder ruling, 2026-12-12). The Terms and
+verbatim, and is English in both locales by their choice. Since 2026-12-13
+the home page and `/work` name our channels and the channels our editing line
+works on (founder decision, replacing the 2026-12-12 "no names" ruling;
+constitution D13). Findings on `/work` are still only ones this site had
+already published. The Terms and
 Privacy rewrites went out with the founders' go-ahead and are open for their
 review afterwards; they are not legal advice.
 
@@ -117,9 +119,16 @@ review afterwards; they are not legal advice.
 - **The one published figure is the founders' own.** `4–6h → 1h` on `/research`
   was measured on a channel the founders operate, with the former web editor,
   and is labelled so. It is carried over from the old `/about`, not re-measured.
-- **The channel trust band is gone, its data is not.** `src/content/channels.ts`
-  and `public/channels/` stay because `tools/verify-channel-art.mjs` and
-  `tools/tests/` check them; the components that rendered them were removed.
+- **Channel numbers are a dated snapshot.** `src/content/showcase.json` and
+  the images in `public/showcase/` are written by
+  `node tools/snapshot-channels.mjs --showcase <showcase data.json URL>` (the
+  URL is not kept in this repository). Re-run it and redeploy to refresh; the
+  page shows the date the snapshot was taken.
+- **Two partner channels have no avatar clearance.** 날계란 and 김계란의 무병장수
+  show a monogram until `brand/reference/channels/SOURCE.md` records the
+  owners' permission.
+- **The YouTube logo is unused.** The integration band was removed on
+  2026-12-13; `public/brands/youtube/` is kept unmodified (constitution D13).
 - **No `Accept-Language` negotiation.** `/` always redirects to `/en`
   (constitution D5), so a Korean visitor lands on English and has to switch.
   Adding negotiation needs a root `middleware.ts`.

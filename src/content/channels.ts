@@ -1,12 +1,9 @@
 /**
  * The channels publishing with SudoCut.
  *
- * NOT RENDERED since the lab reorganisation (founder decision, 2026-12). The trust band
- * that showed these — ChannelTicker, ChannelArtwork and Halftone — was removed
- * with the product home page; recover them from git history if the founders
- * clear channels for /work. This list and the cleared assets in public/channels/
- * stay because tools/verify-channel-art.mjs and tools/tests/ check them, and
- * because which channels may be named publicly is an open founder decision.
+ * Rendered again since 2026-12-13 (founder request): the home page's partner
+ * band and /work list these as the channels our editing line works on. Their
+ * statistics come from tools/snapshot-channels.mjs (src/content/showcase.json).
  *
  * Handles and names are locale-invariant identifiers rather than copy, so like
  * WaitlistCta's FORM_URL they live here and not in messages/.
@@ -93,6 +90,20 @@ export const CHANNELS: readonly Channel[] = [
     name: "AI Community Bloom 블룸",
     frame: "/frames/frame-01.png",
     art: "/channels/aicommunitybloom.webp",
+  },
+  // Added at the founder's request, 2026-12-13, as channels our editing line
+  // works on. Handles checked against youtube.com the same day. No `art`: no
+  // profile-image clearance is recorded for them in
+  // brand/reference/channels/SOURCE.md, so their tiles show a monogram.
+  {
+    handle: "opegg-egg",
+    name: "날계란",
+    frame: "/frames/frame-02.png",
+  },
+  {
+    handle: "egg100sekai",
+    name: "김계란의 무병장수 백세시대",
+    frame: "/frames/frame-03.png",
   },
 ] as const;
 

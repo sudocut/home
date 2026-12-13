@@ -10,8 +10,13 @@ mission, English in both locales by their choice), dates, what `/work` may name,
 retention periods, prices — is never written by guessing. While it is missing,
 the copy value reads `TODO(founder): …`, and nothing is published while any
 remain: `grep -rn 'TODO(founder)' messages/ content/` must be empty.
-`/work` names no people, channels, clients or partners, and each finding must be
-something this site has already published.
+Since 2026-12-13 the home page and `/work` name our channels and the channels
+our editing line works on (founder decision, constitution D13); they still name
+no people or clients, and each finding on `/work` must be something this site has
+already published. Channel figures are dated snapshots from
+`tools/snapshot-channels.mjs`; partner channels' numbers are theirs, never summed
+into ours. The showcase URL that tool reads is private — pass it on the command
+line, never commit it.
 
 ## Authority order — settled, do not re-litigate
 
@@ -31,14 +36,17 @@ an existing token — never hand-pick a hex.
 
 - **One point color.** Cobalt `--sc-action` marks the single required action, at
   most **once per view**. Two cobalt objects on one page is a bug.
-- **Narrow media-pixel exception.** The five cleared channel profile images in
-  `public/channels/*.webp` may render as third-party content pixels inside the
-  trust-band avatar only. Do not sample those pixels into UI. Surrounding chrome
+- **Narrow media-pixel exception** (D8, widened by D13). The cleared partner
+  avatars in `public/channels/*.webp`, our own brands' avatars in
+  `public/showcase/brands/` and the video thumbnails in `public/showcase/videos/`
+  may render as content pixels inside their tile's image box in the home-page
+  bands, and nowhere else. Do not sample those pixels into UI. Surrounding chrome
   — background, border, text, motion, hover and fallback screens — stays
   tokenized ink/paper.
 - **Third-party brand files keep their own colours** (constitution D12). Exactly
   one today: `public/brands/youtube/yt_logo_fullcolor_almostblack_digital.png`,
-  the official YouTube logo, rendered byte-unmodified by `YouTubeConnect`. Do not
+  the official YouTube logo, unused since the YouTube band was removed on
+  2026-12-13 and kept for its return. Do not
   "fix" it into the palette, do not redraw it as a tokenized SVG, do not filter,
   crop or recolour it — the licence forbids it and the API audit depends on it.
   Read `public/brands/youtube/README.md` before touching anything in that folder.
