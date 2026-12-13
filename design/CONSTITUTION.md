@@ -63,6 +63,7 @@ used by the selected *Bauhaus Timeline Proof* direction.
 | ~~D10~~ | ~~The visitor can adjust the screen.~~ **REVERSED the same day**, 2026-08-18. The console is gone. | re-add the console |
 | **D11** | **The screen's shader is chosen by survey, not by habit.** Any two-colour paper-shader is eligible; the palette decides what is even a candidate. Decided 2026-08-18. | see below |
 | **D12** | **A third-party official brand file keeps its own colours.** Narrows W1 to what we draw. One recorded file, unmodified, beside the feature it names. Decided 2026-09-14. | delete `public/brands/` |
+| **D13** | **The home page shows the work.** Three marquees on the home page (our channels, recent uploads, partner channels), with our brands' avatars and video thumbnails as media pixels. Amends D8 and D9's "no third". Decided 2026-12-13. | see below |
 
 ### D5 — English first (2026-07-26, founder)
 
@@ -618,8 +619,50 @@ partnership; a second such file on the same view; an owner's mark on a page
 whose copy claims a capability we do not have (S6 outranks this rule and every
 rule under it).
 
-**In force for:** `public/brands/youtube/yt_logo_fullcolor_almostblack_digital.png`,
-rendered by `src/components/YouTubeConnect.tsx`. That is the whole list.
+**In force for:** `public/brands/youtube/yt_logo_fullcolor_almostblack_digital.png`.
+That is the whole list. It rendered in `YouTubeConnect` until that band was
+removed on 2026-12-13 (D13); the file is kept unmodified and currently unused.
 
 **What reverses it:** delete `public/brands/`. Nothing else on the page depends
 on those pixels — the band degrades to copy, and the copy is still true.
+
+### D13 — the home page shows the work (2026-12-13, founder)
+
+The founder asked for the home page to show the lab's best numbers and its
+channels and videos, in content that scrolls by itself, and to prove the videos
+are really being watched. D8 allowed one marquee and no video stills; D9 allowed
+no third moving thing. Both are amended here, on the home page only.
+
+**Permitted on `/{en,ko}` only:** up to **three** marquee bands — our own
+channels, recent uploads, and the channels our editing line works on — all built
+by `src/components/Marquee.tsx`, which keeps D8's four conditions for every band
+(reduced motion kills it, the stopped rail scrolls, hover and focus pause it,
+copies are `aria-hidden`).
+
+**Media pixels widened, and fenced the same way:**
+
+- our own brands' profile images, copied from our own showcase data into
+  `public/showcase/brands/`;
+- thumbnails of recent uploads from channels our editing line works on, copied
+  into `public/showcase/videos/`;
+- partner avatars only where `brand/reference/channels/SOURCE.md` records
+  clearance. A partner without it shows a monogram drawn in tokens.
+
+The exception still ends at the image's box. Tile chrome, text, borders and hover
+are `var(--sc-*)`, and cobalt stays on the hero's one action.
+
+**Honesty requirements:**
+
+1. Every figure is a dated snapshot, and the page says the date. The numbers are
+   copied into the repository by `tools/snapshot-channels.mjs` so a visitor's
+   browser makes no third-party request.
+2. The headline figures are our own channels only. Partner channels show their
+   own subscriber counts, labelled as theirs, and are never summed into a number
+   presented as ours.
+
+**Consequence for D12:** the YouTube integration band that D12 was written for
+was removed by the same decision, so `public/brands/youtube/` is currently
+unused. It is kept, unmodified, in case the band returns.
+
+**What reverses it:** delete the bands from `app/[locale]/page.tsx`; D8 and D9
+read as before.

@@ -1,0 +1,291 @@
+{
+  "takenAt": "2026-12-13",
+  "own": {
+    "asOf": "2026-12-13 22:22",
+    "tz": "KST",
+    "viewsFrom": "2026-11-13",
+    "viewsTo": "2026-12-12",
+    "views30": 10540887,
+    "bestDay": {
+      "date": "2026-12-03",
+      "views": 975457
+    },
+    "followersFrom": {
+      "date": "2026-11-13",
+      "followers": 4581
+    },
+    "followersTo": {
+      "date": "2026-12-13",
+      "followers": 52837
+    },
+    "channelCount": 28,
+    "brandCount": 10,
+    "languages": ["ja", "ko", "en"],
+    "brands": [
+      {
+        "slug": "blackout-jp",
+        "name": "Blackout JP",
+        "lang": "ja",
+        "url": "https://www.instagram.com/blackoutjp1/",
+        "platform": "instagram",
+        "platforms": ["instagram", "facebook"],
+        "followers": 23815,
+        "views30": 4812289
+      },
+      {
+        "slug": "jeongjeon",
+        "name": "정전",
+        "lang": "ko",
+        "url": "https://www.instagram.com/jeongjeon_diary/",
+        "platform": "instagram",
+        "platforms": ["instagram"],
+        "followers": 16949,
+        "views30": 3334219
+      },
+      {
+        "slug": "40f",
+        "name": "40階の記録",
+        "lang": "ja",
+        "url": "https://www.instagram.com/latest_earthquakes/",
+        "platform": "instagram",
+        "platforms": ["instagram", "facebook"],
+        "followers": 3794,
+        "views30": 919231
+      },
+      {
+        "slug": "frontier-robotics",
+        "name": "Frontier Robotics",
+        "lang": "ko",
+        "url": "https://www.instagram.com/frontier.robotics/",
+        "platform": "instagram",
+        "platforms": ["instagram", "youtube", "facebook"],
+        "followers": 4179,
+        "views30": 906512
+      },
+      {
+        "slug": "frontier-ai",
+        "name": "Frontier AI",
+        "lang": "ko",
+        "url": "https://www.instagram.com/frontier.ai1/",
+        "platform": "instagram",
+        "platforms": ["instagram", "youtube", "facebook"],
+        "followers": 1733,
+        "views30": 372830
+      },
+      {
+        "slug": "frontier-security",
+        "name": "Frontier Security",
+        "lang": "en",
+        "url": "https://www.youtube.com/channel/UCvWuI85FNiQrqc-nLTsrLGw",
+        "platform": "youtube",
+        "platforms": ["youtube"],
+        "followers": 760,
+        "views30": 94853
+      },
+      {
+        "slug": "sanjang",
+        "name": "산장",
+        "lang": "ko",
+        "url": "https://www.instagram.com/napolitan_kr/",
+        "platform": "instagram",
+        "platforms": ["instagram", "facebook"],
+        "followers": 346,
+        "views30": 36919
+      },
+      {
+        "slug": "sudo-remove",
+        "name": "수도리무브",
+        "lang": "ko",
+        "url": "https://www.instagram.com/sudo.remove/",
+        "platform": "instagram",
+        "platforms": ["instagram"],
+        "followers": 1110,
+        "views30": 25798
+      },
+      {
+        "slug": "blackout-eng",
+        "name": "Blackout ENG",
+        "lang": "en",
+        "url": "https://www.instagram.com/blackouteng1/",
+        "platform": "instagram",
+        "platforms": ["instagram", "facebook"],
+        "followers": 126,
+        "views30": 13097
+      },
+      {
+        "slug": "robotics-paper-club",
+        "name": "ロボティクス論文部",
+        "lang": "ja",
+        "url": "https://www.instagram.com/robotics_paper_club/",
+        "platform": "instagram",
+        "platforms": ["instagram", "facebook"],
+        "followers": 0,
+        "views30": 7647
+      }
+    ]
+  },
+  "partners": [
+    {
+      "handle": "eo_korea",
+      "id": "UCQ2DWm5Md16Dc3xRwwhVE7Q",
+      "name": "EO Korea",
+      "subscribers": 771000,
+      "views": 128877403,
+      "videos": 1404
+    },
+    {
+      "handle": "eoglobal",
+      "id": "UClWTCPVi-AU9TeCN6FkGARg",
+      "name": "EO",
+      "subscribers": 715000,
+      "views": 46414429,
+      "videos": 446
+    },
+    {
+      "handle": "sudoremove",
+      "id": "UCdwVtI_TclbVf7QRC_hvc_Q",
+      "name": "sudoremove",
+      "subscribers": 14900,
+      "views": 1929382,
+      "videos": 425
+    },
+    {
+      "handle": "chester_roh",
+      "id": "UCz-BiVywYdO6iXhjXkw_Kgw",
+      "name": "AI Frontier Korea (노정석)",
+      "subscribers": 39400,
+      "views": 1316959,
+      "videos": 149
+    },
+    {
+      "handle": "eegirit",
+      "id": "UClC7JcEtAZVa9vh6IRwlToA",
+      "name": "이기릿 EEgirIT",
+      "subscribers": 58100,
+      "views": 7181755,
+      "videos": 262
+    },
+    {
+      "handle": "rlwrld.dexterity",
+      "id": "UC8WVKTUjrX6E1C2_YuERQ-A",
+      "name": "RLWRLD",
+      "subscribers": 3030,
+      "views": 831857,
+      "videos": 62
+    },
+    {
+      "handle": "aicommunitybloom",
+      "id": "UCl3rCLU4KcVHRrFsCGa8wsg",
+      "name": "AI Community Bloom 블룸",
+      "subscribers": 4290,
+      "views": 577757,
+      "videos": 135
+    },
+    {
+      "handle": "opegg-egg",
+      "id": "UC2BwLjNh5xdRwvX3W2bikeA",
+      "name": "날계란",
+      "subscribers": 60300,
+      "views": 9779321,
+      "videos": 93
+    },
+    {
+      "handle": "egg100sekai",
+      "id": "UC77xAzeo-VIOXDNf1YJ3c9A",
+      "name": "김계란의 무병장수 백세시대",
+      "subscribers": 23800,
+      "views": 4359351,
+      "videos": 26
+    }
+  ],
+  "videos": [
+    {
+      "id": "CrUPAOEzr3M",
+      "title": "의외로 몸에 괜찮은데 인식은 최악인 음식들",
+      "published": "2026-10-23",
+      "views": 1590527,
+      "channel": "egg100sekai",
+      "channelName": "김계란의 무병장수 백세시대"
+    },
+    {
+      "id": "hwSyHocbmBU",
+      "title": "'엡스타인 사건' 그들은 무엇을 숨기고 있나..",
+      "published": "2026-12-03",
+      "views": 506139,
+      "channel": "opegg-egg",
+      "channelName": "날계란"
+    },
+    {
+      "id": "EoFw3tbFXjc",
+      "title": "외계에서 신호가 와도 \"절대 답장하지 마라\".. 과학자들이 규칙까지 만든 이유 [김계란 미스터리/공포]",
+      "published": "2026-12-09",
+      "views": 431569,
+      "channel": "opegg-egg",
+      "channelName": "날계란"
+    },
+    {
+      "id": "g3-gaZNO1JI",
+      "title": "의외로 건강 면에서 아메리카노를 이기는 커피들",
+      "published": "2026-12-08",
+      "views": 413626,
+      "channel": "egg100sekai",
+      "channelName": "김계란의 무병장수 백세시대"
+    },
+    {
+      "id": "nMnCx2M89pw",
+      "title": "129명 전원 사망. 우주보다 미스터리인 심해에서 들려온 소리  [김계란 미스터리/공포]",
+      "published": "2026-11-15",
+      "views": 258552,
+      "channel": "opegg-egg",
+      "channelName": "날계란"
+    },
+    {
+      "id": "9Qe0rvLly3k",
+      "title": "\"다시는 안간다\" 미국 유타 목장, 그곳에서 생긴 기이한 현상들",
+      "published": "2026-11-29",
+      "views": 253905,
+      "channel": "opegg-egg",
+      "channelName": "날계란"
+    },
+    {
+      "id": "L-qAG6L4K_4",
+      "title": "의외로 살 안찌는 고기 랭킹. 모든 부위 다 분석 해봤습니다",
+      "published": "2026-12-02",
+      "views": 241228,
+      "channel": "egg100sekai",
+      "channelName": "김계란의 무병장수 백세시대"
+    },
+    {
+      "id": "H2jGUrX13gI",
+      "title": "2년간 제로 음료로 다이어트를 해봤습니다.",
+      "published": "2026-11-27",
+      "views": 172830,
+      "channel": "egg100sekai",
+      "channelName": "김계란의 무병장수 백세시대"
+    },
+    {
+      "id": "3EQgZO6Kvyc",
+      "title": "로봇 학회도 LLM이 집어삼켰다 [CoRL 2026 리뷰]",
+      "published": "2026-11-27",
+      "views": 70898,
+      "channel": "sudoremove",
+      "channelName": "sudoremove"
+    },
+    {
+      "id": "PrYdKRkxBs8",
+      "title": "로봇 연구자들이 Astra를 받아들이는 법 (CoRL 2026)",
+      "published": "2026-11-19",
+      "views": 21637,
+      "channel": "sudoremove",
+      "channelName": "sudoremove"
+    },
+    {
+      "id": "7FQTJerp1qU",
+      "title": "2026 프리트레이닝 현황, 혼자서도 가능한 GPT-4.5급 베이스 모델",
+      "published": "2026-12-02",
+      "views": 18684,
+      "channel": "sudoremove",
+      "channelName": "sudoremove"
+    }
+  ]
+}
